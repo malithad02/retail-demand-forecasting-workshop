@@ -1,0 +1,8 @@
+2026-05-12 13:49:19,662 RetailForecastPipeline INFO - Starting Retail Demand Forecasting Pipeline
+2026-05-12 13:49:19,667 RetailForecastPipeline INFO - Data preprocessing completed
+2026-05-12 13:49:19,668 RetailForecastPipeline INFO - Feature engineering completed
+2026-05-12 13:49:19,679 RetailForecastPipeline INFO - Features prepared & train/test split done
+2026-05-12 13:49:19,807 RetailForecastPipeline INFO - Model saved at models/random_forest.pkl
+2026-05-12 13:49:19,817 RetailForecastPipeline INFO - Model evaluation completed
+2026-05-12 13:49:19,922 RetailForecastPipeline INFO - Inference completed & predictions saved
+2026-05-12 13:49:19,922 RetailForecastPipeline INFO - Pipeline completed successfully
